@@ -37,6 +37,7 @@ jobs:
         with:
           repository: rustdesk/rustdesk
           submodules: recursive
+          ref: 1.5.3
 
       - name: Install prerequisites
         run: |
